@@ -1,0 +1,17 @@
+[project]
+name = "data-cleaner"
+version = "0.1.0"
+description = "Find data quality issues in CSV/Excel files and apply only the fixes you approve."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

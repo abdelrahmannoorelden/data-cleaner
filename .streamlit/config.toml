@@ -1,0 +1,9 @@
+[server]
+# Largest file a user can upload, in MB
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#2563eb"
