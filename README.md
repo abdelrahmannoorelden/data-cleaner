@@ -37,6 +37,10 @@ Data cleaning depends on what the data *means*. A value of `250` in an `age` col
 
 Placeholders like `N/A`, `null`, `-` and `?` are treated as missing values.
 
+## Built with
+
+Python · pandas · Streamlit · openpyxl · charset-normalizer · pytest · ruff · GitHub Actions
+
 ## How it works
 
 ```mermaid
@@ -166,10 +170,6 @@ def check_lowercase_emails(ctx: CheckContext) -> list[Issue]:
 ```
 
 Then add it to `ALL_CHECKS` in `cleaner/checks/__init__.py`. It shows up in the UI automatically.
-
-## Deploy (free)
-
-Push to GitHub, go to [share.streamlit.io](https://share.streamlit.io), pick the repo and `app.py`. You get a public link to put in this README.
 
 ## Limitations
 
